@@ -1,0 +1,14 @@
+a.out : main.o Registers.o Memory.o Parser.o ALU.o CPU.o
+		c++ main.o Registers.o Memory.o Parser.o ALU.o CPU.o -o emulator
+main.o : main.cpp
+		c++ -c main.cpp
+Registers.o : Registers.cpp
+			c++ -c Registers.cpp
+Memory.o : Memory.cpp
+			c++ -c Memory.cpp
+Parser.o : Parser.cpp
+			c++ -c Parser.cpp
+ALU.o : ALU.cpp
+		c++ -c ALU.cpp
+CPU.o : CPU.cpp
+		c++ -c CPU.cpp
